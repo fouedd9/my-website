@@ -226,6 +226,10 @@ function Skills() {
       name: "Vercel",
       colorClass: "text-cyan-300",
     },
+    {
+      name: "Docker",
+      colorClass: "text-cyan-300",
+    },
   ];
 
   const methodologySkills: Skill[] = [
